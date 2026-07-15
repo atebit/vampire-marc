@@ -55,4 +55,4 @@ js/game.js       scenes, weapons, enemies, wave director, UI
 ```
 
 ---
-Made with Claude Code.
+Built with Claude Code (Claude Fable 5), July 15, 2026.
